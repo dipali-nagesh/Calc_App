@@ -1,0 +1,11 @@
+# USE BASE IMAGE
+FROM python:3.10
+
+# Set working directry
+WORKDIR /app
+
+# Copy file into container
+COPY calculator.py /app/
+
+# Run the script
+CMD ["python" ,"calculator.py"]
